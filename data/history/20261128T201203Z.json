@@ -1,0 +1,47 @@
+{
+  "type": "delta",
+  "timestamp": "2026-11-28T20:12:03Z",
+  "content_hash": "sha256:eb71e558765b7d4e4c7d9be3ff284a093b54b6cade26edf1ad711737f8cc47ef",
+  "previous_hash": "sha256:1c6236d7a43c49966d5cdb6aa24826618db3441018737e345be28e6e88b48a05",
+  "total_pets": 805,
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "pets_changed": 2,
+    "demand_increases": 0,
+    "demand_decreases": 2,
+    "other_changes": 0
+  },
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "strawberry-shortcake-bat-dragon",
+      "name": "Strawberry Shortcake Bat Dragon",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 3,
+          "new": 2,
+          "direction": "down",
+          "delta": -1,
+          "pct": -33.33
+        }
+      ]
+    },
+    {
+      "id": "chocolate-chip-bat-dragon",
+      "name": "Chocolate Chip Bat Dragon",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 3,
+          "new": 2,
+          "direction": "down",
+          "delta": -1,
+          "pct": -33.33
+        }
+      ]
+    }
+  ]
+}
