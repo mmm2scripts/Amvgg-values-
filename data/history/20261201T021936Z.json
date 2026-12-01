@@ -1,0 +1,33 @@
+{
+  "type": "delta",
+  "timestamp": "2026-12-01T02:19:36Z",
+  "content_hash": "sha256:6309180da28ba5f3e0dbaf9574f5ad8bc1bd856c5ed39d9ba590acc5b6e94a14",
+  "previous_hash": "sha256:107dbbefc4b74f68321f758e2f22cb6d392545bfe18b8fb71a7d427d4b6a7489",
+  "total_pets": 805,
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "pets_changed": 1,
+    "demand_increases": 1,
+    "demand_decreases": 0,
+    "other_changes": 0
+  },
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "cryptid",
+      "name": "Cryptid",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 2,
+          "new": 3,
+          "direction": "up",
+          "delta": 1,
+          "pct": 50.0
+        }
+      ]
+    }
+  ]
+}
