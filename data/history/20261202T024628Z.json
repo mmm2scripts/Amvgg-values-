@@ -1,0 +1,89 @@
+{
+  "type": "delta",
+  "timestamp": "2026-12-02T02:46:28Z",
+  "content_hash": "sha256:c8f55a5443a80144deeb485b6d4e2fd231cba76c59211c8e205cf5ec07b43783",
+  "previous_hash": "sha256:6309180da28ba5f3e0dbaf9574f5ad8bc1bd856c5ed39d9ba590acc5b6e94a14",
+  "total_pets": 805,
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "pets_changed": 5,
+    "demand_increases": 4,
+    "demand_decreases": 1,
+    "other_changes": 0
+  },
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "fairy-bat-dragon",
+      "name": "Fairy Bat Dragon",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 3,
+          "new": 2,
+          "direction": "down",
+          "delta": -1,
+          "pct": -33.33
+        }
+      ]
+    },
+    {
+      "id": "owlbear",
+      "name": "Owlbear",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 2,
+          "new": 3,
+          "direction": "up",
+          "delta": 1,
+          "pct": 50.0
+        }
+      ]
+    },
+    {
+      "id": "2d-doggy",
+      "name": "2D Doggy",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "kelp-captain",
+      "name": "Kelp Captain",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "peahen",
+      "name": "Peahen",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    }
+  ]
+}
