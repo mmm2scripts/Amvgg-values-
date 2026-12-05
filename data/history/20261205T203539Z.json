@@ -1,0 +1,128 @@
+{
+  "type": "delta",
+  "timestamp": "2026-12-05T20:35:39Z",
+  "content_hash": "sha256:2b7b618c413cfcafea4d23a9ae93a6df59efee2fb52cc7b3059470c4e2a8a329",
+  "previous_hash": "sha256:c8f55a5443a80144deeb485b6d4e2fd231cba76c59211c8e205cf5ec07b43783",
+  "total_pets": 809,
+  "summary": {
+    "added": 4,
+    "removed": 0,
+    "pets_changed": 6,
+    "demand_increases": 2,
+    "demand_decreases": 4,
+    "other_changes": 0
+  },
+  "added": [
+    {
+      "id": "strawberry-hatchlings",
+      "name": "Strawberry Hatchlings",
+      "demand": "3/3",
+      "demand_stars": 3
+    },
+    {
+      "id": "ezo-flying-squirrel",
+      "name": "Ezo Flying Squirrel",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "teddy-bear-friend",
+      "name": "Teddy Bear Friend",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "clockwork-mouse",
+      "name": "Clockwork Mouse",
+      "demand": "1/3",
+      "demand_stars": 1
+    }
+  ],
+  "removed": [],
+  "changed": [
+    {
+      "id": "strawberry-shortcake-bat-dragon",
+      "name": "Strawberry Shortcake Bat Dragon",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 2,
+          "new": 3,
+          "direction": "up",
+          "delta": 1,
+          "pct": 50.0
+        }
+      ]
+    },
+    {
+      "id": "chocolate-chip-bat-dragon",
+      "name": "Chocolate Chip Bat Dragon",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 2,
+          "new": 3,
+          "direction": "up",
+          "delta": 1,
+          "pct": 50.0
+        }
+      ]
+    },
+    {
+      "id": "tilcayo",
+      "name": "Tilcayo",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 3,
+          "new": 2,
+          "direction": "down",
+          "delta": -1,
+          "pct": -33.33
+        }
+      ]
+    },
+    {
+      "id": "chihuahua",
+      "name": "Chihuahua",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 2,
+          "new": 1,
+          "direction": "down",
+          "delta": -1,
+          "pct": -50.0
+        }
+      ]
+    },
+    {
+      "id": "pain-au-chat",
+      "name": "Pain au Chat",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 2,
+          "new": 1,
+          "direction": "down",
+          "delta": -1,
+          "pct": -50.0
+        }
+      ]
+    },
+    {
+      "id": "hooray",
+      "name": "Hooray",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 2,
+          "new": 1,
+          "direction": "down",
+          "delta": -1,
+          "pct": -50.0
+        }
+      ]
+    }
+  ]
+}
