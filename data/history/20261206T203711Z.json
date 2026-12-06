@@ -1,0 +1,47 @@
+{
+  "type": "delta",
+  "timestamp": "2026-12-06T20:37:11Z",
+  "content_hash": "sha256:f7f6b7f3618e76a475e38406bc268b314e678b336893fd480183809cf2b36dfe",
+  "previous_hash": "sha256:2b7b618c413cfcafea4d23a9ae93a6df59efee2fb52cc7b3059470c4e2a8a329",
+  "total_pets": 809,
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "pets_changed": 2,
+    "demand_increases": 1,
+    "demand_decreases": 1,
+    "other_changes": 0
+  },
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "owlbear",
+      "name": "Owlbear",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 3,
+          "new": 2,
+          "direction": "down",
+          "delta": -1,
+          "pct": -33.33
+        }
+      ]
+    },
+    {
+      "id": "candy-cane-snail",
+      "name": "Candy Cane Snail",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    }
+  ]
+}
