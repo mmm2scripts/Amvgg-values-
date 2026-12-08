@@ -1,0 +1,61 @@
+{
+  "type": "delta",
+  "timestamp": "2026-12-08T18:37:56Z",
+  "content_hash": "sha256:d3bcf9c6f1cd5166eac5e280dbb6ead25822d25e4afbea3cca48b769594a068a",
+  "previous_hash": "sha256:592cc4f00e456d2fa6a091f55ab0e18bc7c85fe6a91e855bab369f056e81a27f",
+  "total_pets": 809,
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "pets_changed": 3,
+    "demand_increases": 0,
+    "demand_decreases": 3,
+    "other_changes": 0
+  },
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "balloon-unicorn",
+      "name": "Balloon Unicorn",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 3,
+          "new": 2,
+          "direction": "down",
+          "delta": -1,
+          "pct": -33.33
+        }
+      ]
+    },
+    {
+      "id": "african-wild-dog",
+      "name": "African Wild Dog",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 3,
+          "new": 2,
+          "direction": "down",
+          "delta": -1,
+          "pct": -33.33
+        }
+      ]
+    },
+    {
+      "id": "cryptid",
+      "name": "Cryptid",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 3,
+          "new": 2,
+          "direction": "down",
+          "delta": -1,
+          "pct": -33.33
+        }
+      ]
+    }
+  ]
+}
