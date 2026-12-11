@@ -1,0 +1,299 @@
+{
+  "type": "delta",
+  "timestamp": "2026-12-11T15:15:18Z",
+  "content_hash": "sha256:67df9d8c8971fbd811cff659c68c1b17246f8a9f1ef3173301ec66b7fa391c27",
+  "previous_hash": "sha256:695af76f98ba6a69dfcb1dd50efee149e9577c85a1a0ac1e4bcc21beafa63333",
+  "total_pets": 809,
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "pets_changed": 20,
+    "demand_increases": 18,
+    "demand_decreases": 2,
+    "other_changes": 0
+  },
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "strawberry-shortcake-bat-dragon",
+      "name": "Strawberry Shortcake Bat Dragon",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 3,
+          "new": 2,
+          "direction": "down",
+          "delta": -1,
+          "pct": -33.33
+        }
+      ]
+    },
+    {
+      "id": "chocolate-chip-bat-dragon",
+      "name": "Chocolate Chip Bat Dragon",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 3,
+          "new": 2,
+          "direction": "down",
+          "delta": -1,
+          "pct": -33.33
+        }
+      ]
+    },
+    {
+      "id": "royal-capuchin-monkey",
+      "name": "Royal Capuchin Monkey",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "super-saru",
+      "name": "Super Saru",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "flower-power-duckling",
+      "name": "Flower Power Duckling",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "castle-hermit-crab",
+      "name": "Castle Hermit Crab",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "musk-ox",
+      "name": "Musk Ox",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "space-whale",
+      "name": "Space Whale",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "pudding-cat",
+      "name": "Pudding Cat",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "gecko",
+      "name": "Gecko",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "eggnog-dog",
+      "name": "Eggnog Dog",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "highland-cow",
+      "name": "Highland Cow",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "quokka",
+      "name": "Quokka",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "leopard-cat",
+      "name": "Leopard Cat",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "hippo",
+      "name": "Hippo",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "toasty-red-panda",
+      "name": "Toasty Red Panda",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "chipmunk",
+      "name": "Chipmunk",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "tarsier",
+      "name": "Tarsier",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "canadian-goose",
+      "name": "Canadian Goose",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    },
+    {
+      "id": "cow-calf",
+      "name": "Cow Calf",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 1,
+          "new": 2,
+          "direction": "up",
+          "delta": 1,
+          "pct": 100.0
+        }
+      ]
+    }
+  ]
+}
