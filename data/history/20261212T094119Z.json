@@ -1,0 +1,37 @@
+{
+  "type": "delta",
+  "timestamp": "2026-12-12T09:41:19Z",
+  "content_hash": "sha256:64235225e67da222aeb92111f4d9c5c295809509b7cc473b1f36a7fcb942d2a9",
+  "previous_hash": "sha256:67df9d8c8971fbd811cff659c68c1b17246f8a9f1ef3173301ec66b7fa391c27",
+  "total_pets": 812,
+  "summary": {
+    "added": 3,
+    "removed": 0,
+    "pets_changed": 0,
+    "demand_increases": 0,
+    "demand_decreases": 0,
+    "other_changes": 0
+  },
+  "added": [
+    {
+      "id": "reindeer-dragon",
+      "name": "Reindeer Dragon",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "snowshoe-hare",
+      "name": "Snowshoe Hare",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "pom-pom-lemming",
+      "name": "Pom Pom Lemming",
+      "demand": "1/3",
+      "demand_stars": 1
+    }
+  ],
+  "removed": [],
+  "changed": []
+}
