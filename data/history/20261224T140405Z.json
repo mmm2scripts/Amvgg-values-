@@ -1,0 +1,33 @@
+{
+  "type": "delta",
+  "timestamp": "2026-12-24T14:04:05Z",
+  "content_hash": "sha256:7a816607a6250598afd4ded69a6a0a4af7ae92b4bef7453119a5d68e7061fb01",
+  "previous_hash": "sha256:a0704a11511e239a567d9c9e681680b74fd33a0e090b58da4f0e286dacf9df76",
+  "total_pets": 818,
+  "summary": {
+    "added": 0,
+    "removed": 0,
+    "pets_changed": 1,
+    "demand_increases": 0,
+    "demand_decreases": 1,
+    "other_changes": 0
+  },
+  "added": [],
+  "removed": [],
+  "changed": [
+    {
+      "id": "strawberry-tortle",
+      "name": "Strawberry Tortle",
+      "changes": [
+        {
+          "field": "demand_stars",
+          "old": 3,
+          "new": 2,
+          "direction": "down",
+          "delta": -1,
+          "pct": -33.33
+        }
+      ]
+    }
+  ]
+}

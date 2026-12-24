@@ -3,9 +3,9 @@
     "name": "AMVGG",
     "url": "https://amvgg.com/values/pets"
   },
-  "last_updated": "2026-12-23T13:55:37Z",
+  "last_updated": "2026-12-24T14:04:05Z",
   "total_pets": 818,
-  "content_hash": "sha256:a0704a11511e239a567d9c9e681680b74fd33a0e090b58da4f0e286dacf9df76",
+  "content_hash": "sha256:7a816607a6250598afd4ded69a6a0a4af7ae92b4bef7453119a5d68e7061fb01",
   "pets": [
     {
       "id": "bat-dragon",
@@ -68,8 +68,8 @@
       "demand_stars": 2
     },
     {
-      "id": "evil-unicorn",
-      "name": "Evil Unicorn",
+      "id": "blazing-lion",
+      "name": "Blazing Lion",
       "demand": "3/3",
       "demand_stars": 3
     },
@@ -80,14 +80,14 @@
       "demand_stars": 2
     },
     {
-      "id": "cryptid",
-      "name": "Cryptid",
+      "id": "evil-unicorn",
+      "name": "Evil Unicorn",
       "demand": "3/3",
       "demand_stars": 3
     },
     {
-      "id": "blazing-lion",
-      "name": "Blazing Lion",
+      "id": "cryptid",
+      "name": "Cryptid",
       "demand": "3/3",
       "demand_stars": 3
     },
@@ -116,14 +116,14 @@
       "demand_stars": 3
     },
     {
-      "id": "mini-pig",
-      "name": "Mini Pig",
+      "id": "arctic-reindeer",
+      "name": "Arctic Reindeer",
       "demand": "3/3",
       "demand_stars": 3
     },
     {
-      "id": "arctic-reindeer",
-      "name": "Arctic Reindeer",
+      "id": "mini-pig",
+      "name": "Mini Pig",
       "demand": "3/3",
       "demand_stars": 3
     },
@@ -206,12 +206,6 @@
       "demand_stars": 2
     },
     {
-      "id": "undead-jousting-horse",
-      "name": "Undead Jousting Horse",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
       "id": "turtle",
       "name": "Turtle",
       "demand": "3/3",
@@ -222,6 +216,12 @@
       "name": "Siamese Cat",
       "demand": "3/3",
       "demand_stars": 3
+    },
+    {
+      "id": "undead-jousting-horse",
+      "name": "Undead Jousting Horse",
+      "demand": "2/3",
+      "demand_stars": 2
     },
     {
       "id": "jekyll-hydra",
@@ -278,14 +278,14 @@
       "demand_stars": 2
     },
     {
-      "id": "lion",
-      "name": "Lion",
+      "id": "border-collie",
+      "name": "Border Collie",
       "demand": "3/3",
       "demand_stars": 3
     },
     {
-      "id": "border-collie",
-      "name": "Border Collie",
+      "id": "lion",
+      "name": "Lion",
       "demand": "3/3",
       "demand_stars": 3
     },
@@ -298,8 +298,8 @@
     {
       "id": "strawberry-tortle",
       "name": "Strawberry Tortle",
-      "demand": "3/3",
-      "demand_stars": 3
+      "demand": "2/3",
+      "demand_stars": 2
     },
     {
       "id": "munchkin-cat",
@@ -326,8 +326,8 @@
       "demand_stars": 3
     },
     {
-      "id": "caterpillar",
-      "name": "Caterpillar",
+      "id": "blue-dog",
+      "name": "Blue Dog",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -338,8 +338,8 @@
       "demand_stars": 3
     },
     {
-      "id": "blue-dog",
-      "name": "Blue Dog",
+      "id": "caterpillar",
+      "name": "Caterpillar",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -350,20 +350,14 @@
       "demand_stars": 2
     },
     {
-      "id": "frost-unicorn",
-      "name": "Frost Unicorn",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
       "id": "black-chested-pheasant",
       "name": "Black-Chested Pheasant",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "sea-slug",
-      "name": "Sea Slug",
+      "id": "frost-unicorn",
+      "name": "Frost Unicorn",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -374,8 +368,8 @@
       "demand_stars": 2
     },
     {
-      "id": "tilcayo",
-      "name": "Tilcayo",
+      "id": "sea-slug",
+      "name": "Sea Slug",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -392,6 +386,12 @@
       "demand_stars": 2
     },
     {
+      "id": "tilcayo",
+      "name": "Tilcayo",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
       "id": "frostbite-bear",
       "name": "Frostbite Bear",
       "demand": "2/3",
@@ -404,14 +404,14 @@
       "demand_stars": 2
     },
     {
-      "id": "strawberry-hatchlings",
-      "name": "Strawberry Hatchlings",
+      "id": "emperor-gorilla",
+      "name": "Emperor Gorilla",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "emperor-gorilla",
-      "name": "Emperor Gorilla",
+      "id": "strawberry-hatchlings",
+      "name": "Strawberry Hatchlings",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -452,16 +452,16 @@
       "demand_stars": 2
     },
     {
-      "id": "cupid-dragon",
-      "name": "Cupid Dragon",
-      "demand": "3/3",
-      "demand_stars": 3
-    },
-    {
       "id": "royal-mistletroll",
       "name": "Royal Mistletroll",
       "demand": "2/3",
       "demand_stars": 2
+    },
+    {
+      "id": "cupid-dragon",
+      "name": "Cupid Dragon",
+      "demand": "3/3",
+      "demand_stars": 3
     },
     {
       "id": "pirate-ghost-capuchin-monkey",
@@ -494,14 +494,26 @@
       "demand_stars": 2
     },
     {
+      "id": "vampire-dragon",
+      "name": "Vampire Dragon",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
       "id": "bald-eagle",
       "name": "Bald Eagle",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "vampire-dragon",
-      "name": "Vampire Dragon",
+      "id": "fallow-deer",
+      "name": "Fallow Deer",
+      "demand": "3/3",
+      "demand_stars": 3
+    },
+    {
+      "id": "caelum-cervi",
+      "name": "Caelum Cervi",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -512,8 +524,8 @@
       "demand_stars": 2
     },
     {
-      "id": "caelum-cervi",
-      "name": "Caelum Cervi",
+      "id": "tortuga-de-la-isla",
+      "name": "Tortuga de la Isla",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -524,20 +536,8 @@
       "demand_stars": 2
     },
     {
-      "id": "tortuga-de-la-isla",
-      "name": "Tortuga de la Isla",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
       "id": "frost-fury",
       "name": "Frost Fury",
-      "demand": "3/3",
-      "demand_stars": 3
-    },
-    {
-      "id": "fallow-deer",
-      "name": "Fallow Deer",
       "demand": "3/3",
       "demand_stars": 3
     },
@@ -572,20 +572,14 @@
       "demand_stars": 2
     },
     {
-      "id": "silverback-gorilla",
-      "name": "Silverback Gorilla",
+      "id": "diamond-hummingbird",
+      "name": "Diamond Hummingbird",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
       "id": "copycat",
       "name": "Copycat",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "diamond-hummingbird",
-      "name": "Diamond Hummingbird",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -608,20 +602,32 @@
       "demand_stars": 2
     },
     {
-      "id": "field-mouse",
-      "name": "Field Mouse",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
       "id": "zombie-buffalo",
       "name": "Zombie Buffalo",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
+      "id": "field-mouse",
+      "name": "Field Mouse",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
       "id": "shrew",
       "name": "Shrew",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "silverback-gorilla",
+      "name": "Silverback Gorilla",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "phantom-dragon",
+      "name": "Phantom Dragon",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -638,26 +644,14 @@
       "demand_stars": 2
     },
     {
-      "id": "phantom-dragon",
-      "name": "Phantom Dragon",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "owlbear",
-      "name": "Owlbear",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
       "id": "glacier-moth",
       "name": "Glacier Moth",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "meerkat",
-      "name": "Meerkat",
+      "id": "owlbear",
+      "name": "Owlbear",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -674,6 +668,18 @@
       "demand_stars": 2
     },
     {
+      "id": "meerkat",
+      "name": "Meerkat",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "diamond-albatross",
+      "name": "Diamond Albatross",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
       "id": "hero-gibbon",
       "name": "Hero Gibbon",
       "demand": "2/3",
@@ -682,12 +688,6 @@
     {
       "id": "christmas-pudding-pup",
       "name": "Christmas Pudding Pup",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "diamond-albatross",
-      "name": "Diamond Albatross",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -704,26 +704,26 @@
       "demand_stars": 2
     },
     {
-      "id": "brown-bear",
-      "name": "Brown Bear",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
       "id": "polar-bear",
       "name": "Polar Bear",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "aurora-fox",
-      "name": "Aurora Fox",
+      "id": "brown-bear",
+      "name": "Brown Bear",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
       "id": "glormy-leo",
       "name": "Glormy Leo",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "aurora-fox",
+      "name": "Aurora Fox",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -736,12 +736,6 @@
     {
       "id": "halloween-white-ghost-dragon",
       "name": "Halloween White Ghost Dragon",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "arctic-dusk-dragon",
-      "name": "Arctic Dusk Dragon",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -770,8 +764,8 @@
       "demand_stars": 2
     },
     {
-      "id": "diamond-king-penguin",
-      "name": "Diamond King Penguin",
+      "id": "arctic-dusk-dragon",
+      "name": "Arctic Dusk Dragon",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -782,8 +776,20 @@
       "demand_stars": 2
     },
     {
+      "id": "hare",
+      "name": "Hare",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
       "id": "purple-butterfly",
       "name": "Purple Butterfly",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "diamond-king-penguin",
+      "name": "Diamond King Penguin",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -794,8 +800,8 @@
       "demand_stars": 2
     },
     {
-      "id": "hare",
-      "name": "Hare",
+      "id": "lava-dragon",
+      "name": "Lava Dragon",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -806,8 +812,8 @@
       "demand_stars": 2
     },
     {
-      "id": "lava-dragon",
-      "name": "Lava Dragon",
+      "id": "rainbow-dragon",
+      "name": "Rainbow Dragon",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -818,20 +824,8 @@
       "demand_stars": 2
     },
     {
-      "id": "rainbow-dragon",
-      "name": "Rainbow Dragon",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
       "id": "cheetah",
       "name": "Cheetah",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "ballet-swan",
-      "name": "Ballet Swan",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -848,14 +842,20 @@
       "demand_stars": 2
     },
     {
-      "id": "majestic-pony",
-      "name": "Majestic Pony",
+      "id": "ballet-swan",
+      "name": "Ballet Swan",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
       "id": "kookaburra",
       "name": "Kookaburra",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "majestic-pony",
+      "name": "Majestic Pony",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -878,8 +878,14 @@
       "demand_stars": 2
     },
     {
-      "id": "flash-weasel",
-      "name": "Flash Weasel",
+      "id": "candy-hare",
+      "name": "Candy Hare",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "ice-cream-hermit-crab",
+      "name": "Ice Cream Hermit Crab",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -896,32 +902,14 @@
       "demand_stars": 2
     },
     {
-      "id": "ice-cream-hermit-crab",
-      "name": "Ice Cream Hermit Crab",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
       "id": "haetyphoon",
       "name": "Haetyphoon",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "candy-hare",
-      "name": "Candy Hare",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "flaming-fox",
-      "name": "Flaming Fox",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "aestus",
-      "name": "Aestus",
+      "id": "flash-weasel",
+      "name": "Flash Weasel",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -932,14 +920,26 @@
       "demand_stars": 2
     },
     {
+      "id": "aestus",
+      "name": "Aestus",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
       "id": "ice-wolf",
       "name": "Ice Wolf",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "llama",
-      "name": "Llama",
+      "id": "flaming-fox",
+      "name": "Flaming Fox",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "lavender-dragon",
+      "name": "Lavender Dragon",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -950,8 +950,14 @@
       "demand_stars": 2
     },
     {
-      "id": "lavender-dragon",
-      "name": "Lavender Dragon",
+      "id": "llama",
+      "name": "Llama",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "naughty-mistletroll",
+      "name": "Naughty Mistletroll",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -968,38 +974,14 @@
       "demand_stars": 2
     },
     {
-      "id": "naughty-mistletroll",
-      "name": "Naughty Mistletroll",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "gaelic-fae",
-      "name": "Gaelic Fae",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "golden-chow-chow",
-      "name": "Golden Chow-Chow",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "ice-golem",
-      "name": "Ice Golem",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
       "id": "turkey",
       "name": "Turkey",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "frost-phoenix",
-      "name": "Frost Phoenix",
+      "id": "gaelic-fae",
+      "name": "Gaelic Fae",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1012,6 +994,30 @@
     {
       "id": "royal-corgi",
       "name": "Royal Corgi",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "ice-golem",
+      "name": "Ice Golem",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "frost-phoenix",
+      "name": "Frost Phoenix",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "golden-chow-chow",
+      "name": "Golden Chow-Chow",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "queen-bee",
+      "name": "Queen Bee",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1034,20 +1040,8 @@
       "demand_stars": 2
     },
     {
-      "id": "queen-bee",
-      "name": "Queen Bee",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "ninja-monkey",
-      "name": "Ninja Monkey",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "cerberus",
-      "name": "Cerberus",
+      "id": "lamb",
+      "name": "Lamb",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1058,20 +1052,14 @@
       "demand_stars": 2
     },
     {
-      "id": "chocolate-dutch-guinea-pig",
-      "name": "Chocolate Dutch Guinea Pig",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
       "id": "moonbeam-butterfly",
       "name": "Moonbeam Butterfly",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "corn-doggo",
-      "name": "Corn Doggo",
+      "id": "cerberus",
+      "name": "Cerberus",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1082,26 +1070,20 @@
       "demand_stars": 2
     },
     {
-      "id": "lamb",
-      "name": "Lamb",
+      "id": "ninja-monkey",
+      "name": "Ninja Monkey",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "golden-penguin",
-      "name": "Golden Penguin",
+      "id": "chocolate-dutch-guinea-pig",
+      "name": "Chocolate Dutch Guinea Pig",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "silly-duck",
-      "name": "Silly Duck",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "leopard-shark",
-      "name": "Leopard Shark",
+      "id": "corn-doggo",
+      "name": "Corn Doggo",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1112,20 +1094,26 @@
       "demand_stars": 2
     },
     {
+      "id": "golden-penguin",
+      "name": "Golden Penguin",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
       "id": "wooly-rhino",
       "name": "Wooly Rhino",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "prismatic-butterfly",
-      "name": "Prismatic Butterfly",
+      "id": "leopard-shark",
+      "name": "Leopard Shark",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "astronaut-gorilla",
-      "name": "Astronaut Gorilla",
+      "id": "silly-duck",
+      "name": "Silly Duck",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1136,8 +1124,8 @@
       "demand_stars": 2
     },
     {
-      "id": "ram",
-      "name": "Ram",
+      "id": "astronaut-gorilla",
+      "name": "Astronaut Gorilla",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1148,8 +1136,8 @@
       "demand_stars": 2
     },
     {
-      "id": "diamond-ladybug",
-      "name": "Diamond Ladybug",
+      "id": "prismatic-butterfly",
+      "name": "Prismatic Butterfly",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1160,50 +1148,14 @@
       "demand_stars": 2
     },
     {
-      "id": "2d-doggy",
-      "name": "2D Doggy",
+      "id": "diamond-ladybug",
+      "name": "Diamond Ladybug",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "zombie-wolf",
-      "name": "Zombie Wolf",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "unicorn",
-      "name": "Unicorn",
-      "demand": "3/3",
-      "demand_stars": 3
-    },
-    {
-      "id": "golden-rat",
-      "name": "Golden Rat",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "shark",
-      "name": "Shark",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "phoenix",
-      "name": "Phoenix",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "lebkuchilla",
-      "name": "Lebkuchilla",
-      "demand": "3/3",
-      "demand_stars": 3
-    },
-    {
-      "id": "chicken",
-      "name": "Chicken",
+      "id": "ram",
+      "name": "Ram",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1214,26 +1166,32 @@
       "demand_stars": 2
     },
     {
-      "id": "green-butterfly",
-      "name": "Green Butterfly",
+      "id": "unicorn",
+      "name": "Unicorn",
+      "demand": "3/3",
+      "demand_stars": 3
+    },
+    {
+      "id": "zombie-wolf",
+      "name": "Zombie Wolf",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "german-shepherd",
-      "name": "German Shepherd",
+      "id": "2d-doggy",
+      "name": "2D Doggy",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "mini-schnauzer",
-      "name": "Mini Schnauzer",
+      "id": "phoenix",
+      "name": "Phoenix",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "dodo",
-      "name": "Dodo",
+      "id": "shark",
+      "name": "Shark",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1244,8 +1202,14 @@
       "demand_stars": 2
     },
     {
-      "id": "vanilla-penguin",
-      "name": "Vanilla Penguin",
+      "id": "chicken",
+      "name": "Chicken",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "mini-schnauzer",
+      "name": "Mini Schnauzer",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1256,32 +1220,62 @@
       "demand_stars": 2
     },
     {
-      "id": "skele-rex",
-      "name": "Skele-Rex",
+      "id": "dodo",
+      "name": "Dodo",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "spinosaurus",
-      "name": "Spinosaurus",
+      "id": "golden-rat",
+      "name": "Golden Rat",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "puffer-fish",
-      "name": "Puffer Fish",
+      "id": "vanilla-penguin",
+      "name": "Vanilla Penguin",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "pirate-hermit-crab",
-      "name": "Pirate Hermit Crab",
+      "id": "lebkuchilla",
+      "name": "Lebkuchilla",
+      "demand": "3/3",
+      "demand_stars": 3
+    },
+    {
+      "id": "german-shepherd",
+      "name": "German Shepherd",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "green-butterfly",
+      "name": "Green Butterfly",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
       "id": "toy-monkey",
       "name": "Toy Monkey",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "skele-rex",
+      "name": "Skele-Rex",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "capybara",
+      "name": "Capybara",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "spinosaurus",
+      "name": "Spinosaurus",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1298,32 +1292,14 @@
       "demand_stars": 2
     },
     {
-      "id": "capybara",
-      "name": "Capybara",
+      "id": "puffer-fish",
+      "name": "Puffer Fish",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "capricorn",
-      "name": "Capricorn",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "ghost-bunny",
-      "name": "Ghost Bunny",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "kelp-captain",
-      "name": "Kelp Captain",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "volcanic-rhino",
-      "name": "Volcanic Rhino",
+      "id": "pirate-hermit-crab",
+      "name": "Pirate Hermit Crab",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1334,8 +1310,14 @@
       "demand_stars": 2
     },
     {
-      "id": "t-rex",
-      "name": "T-Rex",
+      "id": "capricorn",
+      "name": "Capricorn",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "black-widow",
+      "name": "Black Widow",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1346,14 +1328,32 @@
       "demand_stars": 2
     },
     {
-      "id": "dire-stag",
-      "name": "Dire Stag",
+      "id": "kelp-captain",
+      "name": "Kelp Captain",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "black-widow",
-      "name": "Black Widow",
+      "id": "ghost-bunny",
+      "name": "Ghost Bunny",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "volcanic-rhino",
+      "name": "Volcanic Rhino",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "t-rex",
+      "name": "T-Rex",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "dire-stag",
+      "name": "Dire Stag",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1370,42 +1370,6 @@
       "demand_stars": 2
     },
     {
-      "id": "rhino",
-      "name": "Rhino",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "gargoyle",
-      "name": "Gargoyle",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "black-panther",
-      "name": "Black Panther",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "s-mores-raccoon",
-      "name": "S'mores Raccoon",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "octopus",
-      "name": "Octopus",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "drake",
-      "name": "Drake",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
       "id": "red-sand-dollar",
       "name": "Red Sand Dollar",
       "demand": "2/3",
@@ -1418,14 +1382,26 @@
       "demand_stars": 2
     },
     {
+      "id": "golden-walrus",
+      "name": "Golden Walrus",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "drake",
+      "name": "Drake",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
       "id": "cactus-friend",
       "name": "Cactus Friend",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "golden-walrus",
-      "name": "Golden Walrus",
+      "id": "s-mores-raccoon",
+      "name": "S'mores Raccoon",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1436,20 +1412,26 @@
       "demand_stars": 2
     },
     {
-      "id": "black-springer-spaniel",
-      "name": "Black Springer Spaniel",
+      "id": "gargoyle",
+      "name": "Gargoyle",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "rhino",
+      "name": "Rhino",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "brown-springer-spaniel",
-      "name": "Brown Springer Spaniel",
+      "id": "octopus",
+      "name": "Octopus",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "peahen",
-      "name": "Peahen",
+      "id": "black-panther",
+      "name": "Black Panther",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1460,14 +1442,8 @@
       "demand_stars": 1
     },
     {
-      "id": "panda",
-      "name": "Panda",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "guardian-lion",
-      "name": "Guardian Lion",
+      "id": "black-springer-spaniel",
+      "name": "Black Springer Spaniel",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1478,14 +1454,8 @@
       "demand_stars": 2
     },
     {
-      "id": "peach-owl",
-      "name": "Peach Owl",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "tuxedo-cat",
-      "name": "Tuxedo Cat",
+      "id": "guardian-lion",
+      "name": "Guardian Lion",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1496,8 +1466,20 @@
       "demand_stars": 1
     },
     {
-      "id": "kiwi",
-      "name": "Kiwi",
+      "id": "business-monkey",
+      "name": "Business Monkey",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "peach-owl",
+      "name": "Peach Owl",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "brown-springer-spaniel",
+      "name": "Brown Springer Spaniel",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1508,20 +1490,26 @@
       "demand_stars": 1
     },
     {
-      "id": "business-monkey",
-      "name": "Business Monkey",
+      "id": "panda",
+      "name": "Panda",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "english-sheepdog",
-      "name": "English Sheepdog",
+      "id": "peahen",
+      "name": "Peahen",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "royal-capuchin-monkey",
-      "name": "Royal Capuchin Monkey",
+      "id": "kiwi",
+      "name": "Kiwi",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "tuxedo-cat",
+      "name": "Tuxedo Cat",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1532,14 +1520,20 @@
       "demand_stars": 2
     },
     {
+      "id": "english-sheepdog",
+      "name": "English Sheepdog",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
       "id": "binturong",
       "name": "Binturong",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "water-rabbit",
-      "name": "Water Rabbit",
+      "id": "royal-capuchin-monkey",
+      "name": "Royal Capuchin Monkey",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1550,34 +1544,22 @@
       "demand_stars": 2
     },
     {
-      "id": "golden-hummingbird",
-      "name": "Golden Hummingbird",
+      "id": "water-rabbit",
+      "name": "Water Rabbit",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "hippogriff",
+      "name": "Hippogriff",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "gilded-snake",
-      "name": "Gilded Snake",
+      "id": "cuddly-candle",
+      "name": "Cuddly Candle",
       "demand": "1/3",
       "demand_stars": 1
-    },
-    {
-      "id": "orange-butterfly",
-      "name": "Orange Butterfly",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "white-amazon",
-      "name": "White Amazon",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "super-saru",
-      "name": "Super Saru",
-      "demand": "2/3",
-      "demand_stars": 2
     },
     {
       "id": "reindeer",
@@ -1592,14 +1574,8 @@
       "demand_stars": 1
     },
     {
-      "id": "cuddly-candle",
-      "name": "Cuddly Candle",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "pretty-pony",
-      "name": "Pretty Pony",
+      "id": "lynx",
+      "name": "Lynx",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1610,20 +1586,8 @@
       "demand_stars": 2
     },
     {
-      "id": "ghost-dog",
-      "name": "Ghost Dog",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "snow-owl",
-      "name": "Snow Owl",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "winged-horse",
-      "name": "Winged Horse",
+      "id": "orange-butterfly",
+      "name": "Orange Butterfly",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1640,14 +1604,50 @@
       "demand_stars": 2
     },
     {
-      "id": "hippogriff",
-      "name": "Hippogriff",
+      "id": "snow-owl",
+      "name": "Snow Owl",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "winged-horse",
+      "name": "Winged Horse",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "white-amazon",
+      "name": "White Amazon",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "golden-hummingbird",
+      "name": "Golden Hummingbird",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "lynx",
-      "name": "Lynx",
+      "id": "ghost-dog",
+      "name": "Ghost Dog",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "gilded-snake",
+      "name": "Gilded Snake",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "pretty-pony",
+      "name": "Pretty Pony",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "super-saru",
+      "name": "Super Saru",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1658,26 +1658,8 @@
       "demand_stars": 2
     },
     {
-      "id": "seabed-creeper",
-      "name": "Seabed Creeper",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "dimorphodon",
-      "name": "Dimorphodon",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "snowball-pet",
-      "name": "Snowball Pet",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "robo-dog",
-      "name": "Robo Dog",
+      "id": "golden-king-penguin",
+      "name": "Golden King Penguin",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -1688,8 +1670,20 @@
       "demand_stars": 1
     },
     {
+      "id": "cake-friend",
+      "name": "Cake Friend",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
       "id": "great-pyrenees",
       "name": "Great Pyrenees",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "seabed-creeper",
+      "name": "Seabed Creeper",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1700,50 +1694,26 @@
       "demand_stars": 1
     },
     {
-      "id": "sunrise-duckling",
-      "name": "Sunrise Duckling",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "cake-friend",
-      "name": "Cake Friend",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "snowy-fox",
-      "name": "Snowy Fox",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "golden-hamster",
-      "name": "Golden Hamster",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "chocolate-chow-chow",
-      "name": "Chocolate Chow-Chow",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
       "id": "candy-cane-snail",
       "name": "Candy Cane Snail",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "maneki-neko",
-      "name": "Maneki-Neko",
+      "id": "dimorphodon",
+      "name": "Dimorphodon",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "black-chow-chow",
-      "name": "Black Chow-Chow",
+      "id": "sunrise-duckling",
+      "name": "Sunrise Duckling",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "robo-dog",
+      "name": "Robo Dog",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -1754,20 +1724,38 @@
       "demand_stars": 2
     },
     {
+      "id": "golden-hamster",
+      "name": "Golden Hamster",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "black-chow-chow",
+      "name": "Black Chow-Chow",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "snowball-pet",
+      "name": "Snowball Pet",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "maneki-neko",
+      "name": "Maneki-Neko",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "chocolate-chow-chow",
+      "name": "Chocolate Chow-Chow",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
       "id": "blue-betta-fish",
       "name": "Blue Betta Fish",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "golden-king-penguin",
-      "name": "Golden King Penguin",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "baku",
-      "name": "Baku",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -1778,32 +1766,14 @@
       "demand_stars": 1
     },
     {
-      "id": "kitty-bat",
-      "name": "Kitty Bat",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "blue-ringed-octopus",
-      "name": "Blue Ringed Octopus",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "emberlight",
-      "name": "Emberlight",
+      "id": "golden-albatross",
+      "name": "Golden Albatross",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "king-bee",
-      "name": "King Bee",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "red-squirrel",
-      "name": "Red Squirrel",
+      "id": "kitty-bat",
+      "name": "Kitty Bat",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1814,20 +1784,8 @@
       "demand_stars": 2
     },
     {
-      "id": "ranger-beaver",
-      "name": "Ranger Beaver",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
       "id": "berry-cool-cube",
       "name": "Berry Cool Cube",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "cobra",
-      "name": "Cobra",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -1838,8 +1796,32 @@
       "demand_stars": 1
     },
     {
-      "id": "chimera",
-      "name": "Chimera",
+      "id": "squid",
+      "name": "Squid",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "ranger-beaver",
+      "name": "Ranger Beaver",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "headless-horse",
+      "name": "Headless Horse",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "amami-rabbit",
+      "name": "Amami Rabbit",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "snowy-fox",
+      "name": "Snowy Fox",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -1850,20 +1832,20 @@
       "demand_stars": 1
     },
     {
-      "id": "headless-horse",
-      "name": "Headless Horse",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "golden-albatross",
-      "name": "Golden Albatross",
+      "id": "emberlight",
+      "name": "Emberlight",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "amami-rabbit",
-      "name": "Amami Rabbit",
+      "id": "baku",
+      "name": "Baku",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "red-squirrel",
+      "name": "Red Squirrel",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1874,50 +1856,26 @@
       "demand_stars": 1
     },
     {
-      "id": "squid",
-      "name": "Squid",
+      "id": "chimera",
+      "name": "Chimera",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "winter-buck",
-      "name": "Winter Buck",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "black-macaque",
-      "name": "Black Macaque",
+      "id": "king-bee",
+      "name": "King Bee",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "chameleon",
-      "name": "Chameleon",
+      "id": "cobra",
+      "name": "Cobra",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "musk-ox",
-      "name": "Musk Ox",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "slimingo",
-      "name": "Slimingo",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "pumpkin-friend",
-      "name": "Pumpkin Friend",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "flower-power-duckling",
-      "name": "Flower Power Duckling",
+      "id": "blue-ringed-octopus",
+      "name": "Blue Ringed Octopus",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1928,26 +1886,26 @@
       "demand_stars": 1
     },
     {
-      "id": "lunar-moon-bear",
-      "name": "Lunar Moon Bear",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "shiver-wolf",
-      "name": "Shiver Wolf",
+      "id": "musk-ox",
+      "name": "Musk Ox",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "griffin",
-      "name": "Griffin",
+      "id": "pumpkin-friend",
+      "name": "Pumpkin Friend",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "golden-jaguar",
+      "name": "Golden Jaguar",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "castle-hermit-crab",
-      "name": "Castle Hermit Crab",
+      "id": "flower-power-duckling",
+      "name": "Flower Power Duckling",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1956,6 +1914,24 @@
       "name": "Bunny Swirl",
       "demand": "2/3",
       "demand_stars": 2
+    },
+    {
+      "id": "pupcake",
+      "name": "Pupcake",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "space-whale",
+      "name": "Space Whale",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "lunar-moon-bear",
+      "name": "Lunar Moon Bear",
+      "demand": "1/3",
+      "demand_stars": 1
     },
     {
       "id": "albino-bat",
@@ -1970,20 +1946,26 @@
       "demand_stars": 1
     },
     {
-      "id": "pupcake",
-      "name": "Pupcake",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "golden-jaguar",
-      "name": "Golden Jaguar",
+      "id": "griffin",
+      "name": "Griffin",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "tasmanian-devil",
-      "name": "Tasmanian Devil",
+      "id": "ash-zebra",
+      "name": "Ash Zebra",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "shiver-wolf",
+      "name": "Shiver Wolf",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "happy-duckling",
+      "name": "Happy Duckling",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -1994,22 +1976,58 @@
       "demand_stars": 1
     },
     {
-      "id": "happy-duckling",
-      "name": "Happy Duckling",
+      "id": "castle-hermit-crab",
+      "name": "Castle Hermit Crab",
       "demand": "2/3",
       "demand_stars": 2
     },
     {
-      "id": "space-whale",
-      "name": "Space Whale",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "ash-zebra",
-      "name": "Ash Zebra",
+      "id": "slimingo",
+      "name": "Slimingo",
       "demand": "1/3",
       "demand_stars": 1
+    },
+    {
+      "id": "chameleon",
+      "name": "Chameleon",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "winter-buck",
+      "name": "Winter Buck",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "tasmanian-devil",
+      "name": "Tasmanian Devil",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "black-macaque",
+      "name": "Black Macaque",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "merry-mistletroll",
+      "name": "Merry Mistletroll",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "tarsier",
+      "name": "Tarsier",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "horse",
+      "name": "Horse",
+      "demand": "2/3",
+      "demand_stars": 2
     },
     {
       "id": "coconut-friend",
@@ -2018,8 +2036,110 @@
       "demand_stars": 1
     },
     {
-      "id": "toasty-red-panda",
-      "name": "Toasty Red Panda",
+      "id": "villain-gibbon",
+      "name": "Villain Gibbon",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "dimension-drifter",
+      "name": "Dimension Drifter",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "sunglider",
+      "name": "Sunglider",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "primal-kaijunior",
+      "name": "Primal Kaijunior",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "priceless-shrimp",
+      "name": "Priceless Shrimp",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "striped-eggy",
+      "name": "Striped Eggy",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "evil-chickatrice",
+      "name": "Evil Chickatrice",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "vermilion-butterfly",
+      "name": "Vermilion Butterfly",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "highland-cow",
+      "name": "Highland Cow",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "moonlight-moth",
+      "name": "Moonlight Moth",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "mr-whiskerpips",
+      "name": "Mr. Whiskerpips",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "pink-betta-fish",
+      "name": "Pink Betta Fish",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "rosy-maple-moth",
+      "name": "Rosy Maple Moth",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "cow-calf",
+      "name": "Cow Calf",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "golden-tortoise-beetle",
+      "name": "Golden Tortoise Beetle",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "nautilus",
+      "name": "Nautilus",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "halloween-evil-dachshund",
+      "name": "Halloween Evil Dachshund",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "quokka",
+      "name": "Quokka",
       "demand": "2/3",
       "demand_stars": 2
     },
@@ -2030,8 +2150,44 @@
       "demand_stars": 1
     },
     {
-      "id": "merry-mistletroll",
-      "name": "Merry Mistletroll",
+      "id": "pudding-cat",
+      "name": "Pudding Cat",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "evil-basilisk",
+      "name": "Evil Basilisk",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "indian-flying-fox",
+      "name": "Indian Flying Fox",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "toasty-red-panda",
+      "name": "Toasty Red Panda",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "eggnog-dog",
+      "name": "Eggnog Dog",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "koala",
+      "name": "Koala",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "halloween-golden-mummy-cat",
+      "name": "Halloween Golden Mummy Cat",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -2048,122 +2204,8 @@
       "demand_stars": 2
     },
     {
-      "id": "indian-flying-fox",
-      "name": "Indian Flying Fox",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "highland-cow",
-      "name": "Highland Cow",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "halloween-evil-dachshund",
-      "name": "Halloween Evil Dachshund",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "pudding-cat",
-      "name": "Pudding Cat",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "evil-chickatrice",
-      "name": "Evil Chickatrice",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "pink-betta-fish",
-      "name": "Pink Betta Fish",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "mr-whiskerpips",
-      "name": "Mr. Whiskerpips",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "moonlight-moth",
-      "name": "Moonlight Moth",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "eggnog-dog",
-      "name": "Eggnog Dog",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "golden-tortoise-beetle",
-      "name": "Golden Tortoise Beetle",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "koala",
-      "name": "Koala",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "striped-eggy",
-      "name": "Striped Eggy",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "vermilion-butterfly",
-      "name": "Vermilion Butterfly",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "cow-calf",
-      "name": "Cow Calf",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "rosy-maple-moth",
-      "name": "Rosy Maple Moth",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "quokka",
-      "name": "Quokka",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "pupcicle",
-      "name": "Pupcicle",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "evil-basilisk",
-      "name": "Evil Basilisk",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "tarsier",
-      "name": "Tarsier",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "priceless-shrimp",
-      "name": "Priceless Shrimp",
+      "id": "frostclaw",
+      "name": "Frostclaw",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -2174,62 +2216,8 @@
       "demand_stars": 2
     },
     {
-      "id": "nautilus",
-      "name": "Nautilus",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "irish-elk",
-      "name": "Irish Elk",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "giant-blue-scarab",
-      "name": "Giant Blue Scarab",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "leopard-cat",
-      "name": "Leopard Cat",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "villain-gibbon",
-      "name": "Villain Gibbon",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "dimension-drifter",
-      "name": "Dimension Drifter",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "halloween-golden-mummy-cat",
-      "name": "Halloween Golden Mummy Cat",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
       "id": "kraken",
       "name": "Kraken",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "chipmunk",
-      "name": "Chipmunk",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "frostclaw",
-      "name": "Frostclaw",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -2240,44 +2228,8 @@
       "demand_stars": 2
     },
     {
-      "id": "sunglider",
-      "name": "Sunglider",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
       "id": "fleur-de-ice",
       "name": "Fleur De Ice",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "primal-kaijunior",
-      "name": "Primal Kaijunior",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "general-sheepdog",
-      "name": "General Sheepdog",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "glormy-dolphin",
-      "name": "Glormy Dolphin",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "royal-palace-spaniel",
-      "name": "Royal Palace Spaniel",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "evil-chick",
-      "name": "Evil Chick",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -2288,14 +2240,26 @@
       "demand_stars": 2
     },
     {
-      "id": "horse",
-      "name": "Horse",
-      "demand": "2/3",
-      "demand_stars": 2
+      "id": "giant-blue-scarab",
+      "name": "Giant Blue Scarab",
+      "demand": "1/3",
+      "demand_stars": 1
     },
     {
-      "id": "flaming-zebra",
-      "name": "Flaming Zebra",
+      "id": "evil-chick",
+      "name": "Evil Chick",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "royal-palace-spaniel",
+      "name": "Royal Palace Spaniel",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "general-sheepdog",
+      "name": "General Sheepdog",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -2306,128 +2270,44 @@
       "demand_stars": 1
     },
     {
-      "id": "scarlet-butterfly",
-      "name": "Scarlet Butterfly",
+      "id": "leopard-cat",
+      "name": "Leopard Cat",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "irish-elk",
+      "name": "Irish Elk",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "summer-walrus",
-      "name": "Summer Walrus",
+      "id": "flaming-zebra",
+      "name": "Flaming Zebra",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "chihuahua",
-      "name": "Chihuahua",
+      "id": "glormy-dolphin",
+      "name": "Glormy Dolphin",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "preppy-capuchin-monkey",
-      "name": "Preppy Capuchin Monkey",
-      "demand": "1/3",
-      "demand_stars": 1
+      "id": "pupcicle",
+      "name": "Pupcicle",
+      "demand": "2/3",
+      "demand_stars": 2
     },
     {
-      "id": "hooray",
-      "name": "Hooray",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "gingerbread-reindeer",
-      "name": "Gingerbread Reindeer",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "inmate-capuchin-monkey",
-      "name": "Inmate Capuchin Monkey",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "sprout-snail",
-      "name": "Sprout Snail",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "halloween-white-skeleton-dog",
-      "name": "Halloween White Skeleton Dog",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "sloth",
-      "name": "Sloth",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "nightmare-owl",
-      "name": "Nightmare Owl",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "frog",
-      "name": "Frog",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "rooster",
-      "name": "Rooster",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "ostrich",
-      "name": "Ostrich",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "mirai-moth",
-      "name": "Mirai Moth",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "lunar-gold-tiger",
-      "name": "Lunar Gold Tiger",
-      "demand": "1/3",
-      "demand_stars": 1
+      "id": "chipmunk",
+      "name": "Chipmunk",
+      "demand": "2/3",
+      "demand_stars": 2
     },
     {
       "id": "wolf",
       "name": "Wolf",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "glyptodon",
-      "name": "Glyptodon",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "cassowary",
-      "name": "Cassowary",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "scarecrow-cat",
-      "name": "Scarecrow Cat",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "elasmosaurus",
-      "name": "Elasmosaurus",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -2438,8 +2318,8 @@
       "demand_stars": 1
     },
     {
-      "id": "feesh",
-      "name": "Feesh",
+      "id": "preppy-capuchin-monkey",
+      "name": "Preppy Capuchin Monkey",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -2456,14 +2336,8 @@
       "demand_stars": 1
     },
     {
-      "id": "partridge",
-      "name": "Partridge",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "punk-pony",
-      "name": "Punk Pony",
+      "id": "summer-walrus",
+      "name": "Summer Walrus",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -2474,56 +2348,128 @@
       "demand_stars": 1
     },
     {
-      "id": "strawberry-shortcake-ducky",
-      "name": "Strawberry Shortcake Ducky",
+      "id": "scarlet-butterfly",
+      "name": "Scarlet Butterfly",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "fire-mare",
-      "name": "Fire Mare",
+      "id": "sloth",
+      "name": "Sloth",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "metal-ox",
-      "name": "Metal Ox",
+      "id": "glyptodon",
+      "name": "Glyptodon",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "kage-crow",
-      "name": "Kage Crow",
+      "id": "scarecrow-cat",
+      "name": "Scarecrow Cat",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "zodiac-minion-chick",
-      "name": "Zodiac Minion Chick",
+      "id": "rooster",
+      "name": "Rooster",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "seafoam-butterfly",
-      "name": "Seafoam Butterfly",
+      "id": "gingerbread-reindeer",
+      "name": "Gingerbread Reindeer",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "angus-bull",
-      "name": "Angus Bull",
+      "id": "inmate-capuchin-monkey",
+      "name": "Inmate Capuchin Monkey",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "snowball-pug",
-      "name": "Snowball Pug",
+      "id": "chihuahua",
+      "name": "Chihuahua",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "dracula-parrot",
-      "name": "Dracula Parrot",
+      "id": "halloween-white-skeleton-dog",
+      "name": "Halloween White Skeleton Dog",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "sprout-snail",
+      "name": "Sprout Snail",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "partridge",
+      "name": "Partridge",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "frog",
+      "name": "Frog",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "punk-pony",
+      "name": "Punk Pony",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "nightmare-owl",
+      "name": "Nightmare Owl",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "hooray",
+      "name": "Hooray",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "mirai-moth",
+      "name": "Mirai Moth",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "lunar-gold-tiger",
+      "name": "Lunar Gold Tiger",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "cassowary",
+      "name": "Cassowary",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "elasmosaurus",
+      "name": "Elasmosaurus",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "feesh",
+      "name": "Feesh",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "ostrich",
+      "name": "Ostrich",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -2534,14 +2480,8 @@
       "demand_stars": 1
     },
     {
-      "id": "seagull",
-      "name": "Seagull",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "rice-cake-rabbit",
-      "name": "Rice Cake Rabbit",
+      "id": "chick",
+      "name": "Chick",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -2558,26 +2498,20 @@
       "demand_stars": 1
     },
     {
-      "id": "clownfish",
-      "name": "Clownfish",
+      "id": "dracula-parrot",
+      "name": "Dracula Parrot",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "love-bird",
-      "name": "Love Bird",
+      "id": "seafoam-butterfly",
+      "name": "Seafoam Butterfly",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "koi-carp",
-      "name": "Koi Carp",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "komodo-dragon",
-      "name": "Komodo Dragon",
+      "id": "zodiac-minion-chick",
+      "name": "Zodiac Minion Chick",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -2594,20 +2528,44 @@
       "demand_stars": 1
     },
     {
-      "id": "skunk",
-      "name": "Skunk",
+      "id": "metal-ox",
+      "name": "Metal Ox",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "bauble-buddies",
-      "name": "Bauble Buddies",
+      "id": "koi-carp",
+      "name": "Koi Carp",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "chick",
-      "name": "Chick",
+      "id": "komodo-dragon",
+      "name": "Komodo Dragon",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "seagull",
+      "name": "Seagull",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "fire-mare",
+      "name": "Fire Mare",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "clownfish",
+      "name": "Clownfish",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "kage-crow",
+      "name": "Kage Crow",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -2618,50 +2576,62 @@
       "demand_stars": 1
     },
     {
-      "id": "peregrine-falcon",
-      "name": "Peregrine Falcon",
+      "id": "strawberry-shortcake-ducky",
+      "name": "Strawberry Shortcake Ducky",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "sea-angel",
-      "name": "Sea Angel",
+      "id": "angus-bull",
+      "name": "Angus Bull",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "lobster",
-      "name": "Lobster",
+      "id": "love-bird",
+      "name": "Love Bird",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "2021-uplift-butterfly",
-      "name": "2021 Uplift Butterfly",
+      "id": "bauble-buddies",
+      "name": "Bauble Buddies",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "praying-mantis",
-      "name": "Praying Mantis",
+      "id": "snowball-pug",
+      "name": "Snowball Pug",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "skunk",
+      "name": "Skunk",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "rice-cake-rabbit",
+      "name": "Rice Cake Rabbit",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "fanghorn-tortoise",
+      "name": "Fanghorn Tortoise",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "water-moon-bear",
+      "name": "Water Moon Bear",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
       "id": "ghost-chick",
       "name": "Ghost Chick",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "kappakid",
-      "name": "Kappakid",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "bird-of-paradise",
-      "name": "Bird of Paradise",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -2678,26 +2648,98 @@
       "demand_stars": 1
     },
     {
-      "id": "malaysian-tapir",
-      "name": "Malaysian Tapir",
+      "id": "bubblegeist",
+      "name": "Bubblegeist",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "deathstalker-scorpion",
-      "name": "Deathstalker Scorpion",
+      "id": "hydra",
+      "name": "Hydra",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "spider-crab",
-      "name": "Spider Crab",
+      "id": "deinonychus",
+      "name": "Deinonychus",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
       "id": "ghostly-cat",
       "name": "Ghostly Cat",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "trapdoor-snail",
+      "name": "Trapdoor Snail",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "christmas-spirit",
+      "name": "Christmas Spirit",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "malaysian-tapir",
+      "name": "Malaysian Tapir",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "prism-snake",
+      "name": "Prism Snake",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "magma-moose",
+      "name": "Magma Moose",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "starhopper",
+      "name": "Starhopper",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "coyote",
+      "name": "Coyote",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "ornate-horned-frog",
+      "name": "Ornate Horned Frog",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "snow-leopard",
+      "name": "Snow Leopard",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "steppe-lion",
+      "name": "Steppe Lion",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "lobster",
+      "name": "Lobster",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "bird-of-paradise",
+      "name": "Bird of Paradise",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -2714,44 +2756,20 @@
       "demand_stars": 1
     },
     {
-      "id": "goldfish",
-      "name": "Goldfish",
+      "id": "peregrine-falcon",
+      "name": "Peregrine Falcon",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "grave-owl",
-      "name": "Grave Owl",
+      "id": "spider-crab",
+      "name": "Spider Crab",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "christmas-spirit",
-      "name": "Christmas Spirit",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "steppe-lion",
-      "name": "Steppe Lion",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "pine-marten",
-      "name": "Pine Marten",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "magma-snail",
-      "name": "Magma Snail",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "sabertooth",
-      "name": "Sabertooth",
+      "id": "2021-uplift-butterfly",
+      "name": "2021 Uplift Butterfly",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -2762,86 +2780,8 @@
       "demand_stars": 1
     },
     {
-      "id": "water-moon-bear",
-      "name": "Water Moon Bear",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "hummingbird",
-      "name": "Hummingbird",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "salamander",
-      "name": "Salamander",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "fanghorn-tortoise",
-      "name": "Fanghorn Tortoise",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "trapdoor-snail",
-      "name": "Trapdoor Snail",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "vulture",
-      "name": "Vulture",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "magma-moose",
-      "name": "Magma Moose",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "snow-leopard",
-      "name": "Snow Leopard",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "basilisk",
-      "name": "Basilisk",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "prism-snake",
-      "name": "Prism Snake",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "deinonychus",
-      "name": "Deinonychus",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "raccoon",
-      "name": "Raccoon",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "blossom-snake",
-      "name": "Blossom Snake",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "bubblegeist",
-      "name": "Bubblegeist",
+      "id": "magma-snail",
+      "name": "Magma Snail",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -2852,32 +2792,38 @@
       "demand_stars": 1
     },
     {
-      "id": "hydra",
-      "name": "Hydra",
+      "id": "deathstalker-scorpion",
+      "name": "Deathstalker Scorpion",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "nebula-snake",
-      "name": "Nebula Snake",
+      "id": "sabertooth",
+      "name": "Sabertooth",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "ornate-horned-frog",
-      "name": "Ornate Horned Frog",
+      "id": "sea-angel",
+      "name": "Sea Angel",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "starhopper",
-      "name": "Starhopper",
+      "id": "vulture",
+      "name": "Vulture",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "singularity-pisces",
-      "name": "Singularity Pisces",
+      "id": "goldfish",
+      "name": "Goldfish",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "basilisk",
+      "name": "Basilisk",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -2888,296 +2834,62 @@
       "demand_stars": 1
     },
     {
-      "id": "coyote",
-      "name": "Coyote",
+      "id": "salamander",
+      "name": "Salamander",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "eggnog-hare",
-      "name": "Eggnog Hare",
+      "id": "pine-marten",
+      "name": "Pine Marten",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "firefighter-gibbon",
-      "name": "Firefighter Gibbon",
+      "id": "blossom-snake",
+      "name": "Blossom Snake",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "albatross",
-      "name": "Albatross",
+      "id": "kappakid",
+      "name": "Kappakid",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "maine-coon",
-      "name": "Maine Coon",
+      "id": "grave-owl",
+      "name": "Grave Owl",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "mecha-r4bbit",
-      "name": "Mecha R4BBIT",
+      "id": "raccoon",
+      "name": "Raccoon",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "australian-kelpie",
-      "name": "Australian Kelpie",
+      "id": "nebula-snake",
+      "name": "Nebula Snake",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "sasquatch",
-      "name": "Sasquatch",
+      "id": "praying-mantis",
+      "name": "Praying Mantis",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "officer-gibbon",
-      "name": "Officer Gibbon",
+      "id": "hummingbird",
+      "name": "Hummingbird",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "cozy-mistletroll",
-      "name": "Cozy Mistletroll",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "yellow-butterfly",
-      "name": "Yellow Butterfly",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "temple-friend",
-      "name": "Temple Friend",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "zombie-chick",
-      "name": "Zombie Chick",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "red-fox",
-      "name": "Red Fox",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "quetzalcoatl",
-      "name": "Quetzalcoatl",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "winter-doe",
-      "name": "Winter Doe",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "2022-uplift-butterfly",
-      "name": "2022 Uplift Butterfly",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "nutcracker-squirrel",
-      "name": "Nutcracker Squirrel",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "red-crowned-crane",
-      "name": "Red Crowned Crane",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "snowy-cookie",
-      "name": "Snowy Cookie",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "indian-leopard",
-      "name": "Indian Leopard",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "black-kite",
-      "name": "Black Kite",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "tan-chow-chow",
-      "name": "Tan Chow-Chow",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "king-penguin",
-      "name": "King Penguin",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "ladybug",
-      "name": "Ladybug",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "green-amazon",
-      "name": "Green Amazon",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "pterodactyl",
-      "name": "Pterodactyl",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "warthog",
-      "name": "Warthog",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "cold-cube",
-      "name": "Cold Cube",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "choco-penguin",
-      "name": "Choco Penguin",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "brown-chested-pheasant",
-      "name": "Brown-Chested Pheasant",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "mongoose",
-      "name": "Mongoose",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "penguin",
-      "name": "Penguin",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "diamond-dragon",
-      "name": "Diamond Dragon",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "rock",
-      "name": "Rock",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "bloodhound",
-      "name": "Bloodhound",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "giant-black-scarab",
-      "name": "Giant Black Scarab",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "emu",
-      "name": "Emu",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "undead-elk",
-      "name": "Undead Elk",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "cute-a-cabra",
-      "name": "Cute-A-Cabra",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "clementine-owl",
-      "name": "Clementine Owl",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "ibex",
-      "name": "Ibex",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "snowman",
-      "name": "Snowman",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "dilophosaurus",
-      "name": "Dilophosaurus",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "ringmaster-gibbon",
-      "name": "Ringmaster Gibbon",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "momma-moose",
-      "name": "Momma Moose",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "rock-pigeon",
-      "name": "Rock Pigeon",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "hamster",
-      "name": "Hamster",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "gingerbread-mouse",
-      "name": "Gingerbread Mouse",
+      "id": "singularity-pisces",
+      "name": "Singularity Pisces",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3188,14 +2900,74 @@
       "demand_stars": 1
     },
     {
-      "id": "singularity-beetle",
-      "name": "Singularity Beetle",
+      "id": "black-kite",
+      "name": "Black Kite",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "ankylosaurus",
-      "name": "Ankylosaurus",
+      "id": "yellow-butterfly",
+      "name": "Yellow Butterfly",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "ringmaster-gibbon",
+      "name": "Ringmaster Gibbon",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "indian-leopard",
+      "name": "Indian Leopard",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "nutcracker-squirrel",
+      "name": "Nutcracker Squirrel",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "gingerbread-mouse",
+      "name": "Gingerbread Mouse",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "eggnog-hare",
+      "name": "Eggnog Hare",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "brown-chested-pheasant",
+      "name": "Brown-Chested Pheasant",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "officer-gibbon",
+      "name": "Officer Gibbon",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "momma-moose",
+      "name": "Momma Moose",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "mecha-r4bbit",
+      "name": "Mecha R4BBIT",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "choco-penguin",
+      "name": "Choco Penguin",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3206,14 +2978,170 @@
       "demand_stars": 1
     },
     {
+      "id": "warthog",
+      "name": "Warthog",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "hamster",
+      "name": "Hamster",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
       "id": "narwhal",
       "name": "Narwhal",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "lammergeier",
-      "name": "Lammergeier",
+      "id": "clementine-owl",
+      "name": "Clementine Owl",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "red-fox",
+      "name": "Red Fox",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "2022-uplift-butterfly",
+      "name": "2022 Uplift Butterfly",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "singularity-beetle",
+      "name": "Singularity Beetle",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "cute-a-cabra",
+      "name": "Cute-A-Cabra",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "albatross",
+      "name": "Albatross",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "quetzalcoatl",
+      "name": "Quetzalcoatl",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "ladybug",
+      "name": "Ladybug",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "rock-pigeon",
+      "name": "Rock Pigeon",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "dilophosaurus",
+      "name": "Dilophosaurus",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "king-penguin",
+      "name": "King Penguin",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "australian-kelpie",
+      "name": "Australian Kelpie",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "cozy-mistletroll",
+      "name": "Cozy Mistletroll",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "zombie-chick",
+      "name": "Zombie Chick",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "temple-friend",
+      "name": "Temple Friend",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "giant-black-scarab",
+      "name": "Giant Black Scarab",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "pterodactyl",
+      "name": "Pterodactyl",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "woolly-mammoth",
+      "name": "Woolly Mammoth",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "mongoose",
+      "name": "Mongoose",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "rock",
+      "name": "Rock",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "green-amazon",
+      "name": "Green Amazon",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "sasquatch",
+      "name": "Sasquatch",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "firefighter-gibbon",
+      "name": "Firefighter Gibbon",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "maine-coon",
+      "name": "Maine Coon",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "penguin",
+      "name": "Penguin",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3224,8 +3152,80 @@
       "demand_stars": 1
     },
     {
-      "id": "woolly-mammoth",
-      "name": "Woolly Mammoth",
+      "id": "diamond-dragon",
+      "name": "Diamond Dragon",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "cold-cube",
+      "name": "Cold Cube",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "tan-chow-chow",
+      "name": "Tan Chow-Chow",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "lammergeier",
+      "name": "Lammergeier",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "bloodhound",
+      "name": "Bloodhound",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "ankylosaurus",
+      "name": "Ankylosaurus",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "snowy-cookie",
+      "name": "Snowy Cookie",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "undead-elk",
+      "name": "Undead Elk",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "snowman",
+      "name": "Snowman",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "red-crowned-crane",
+      "name": "Red Crowned Crane",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "winter-doe",
+      "name": "Winter Doe",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "ibex",
+      "name": "Ibex",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "emu",
+      "name": "Emu",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3242,14 +3242,14 @@
       "demand_stars": 1
     },
     {
-      "id": "golden-unicorn",
-      "name": "Golden Unicorn",
+      "id": "glormy-crab",
+      "name": "Glormy Crab",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "reindeer-dragon",
-      "name": "Reindeer Dragon",
+      "id": "golden-unicorn",
+      "name": "Golden Unicorn",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3266,62 +3266,8 @@
       "demand_stars": 1
     },
     {
-      "id": "glormy-crab",
-      "name": "Glormy Crab",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
       "id": "skelicorn",
       "name": "Skelicorn",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "ibis",
-      "name": "Ibis",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "thorny-devil",
-      "name": "Thorny Devil",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "slug",
-      "name": "Slug",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "dirty-ducky",
-      "name": "Dirty Ducky",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "starmite",
-      "name": "Starmite",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "scarecrow-horse",
-      "name": "Scarecrow Horse",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "electric-hornet",
-      "name": "Electric Hornet",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "lunar-white-tiger",
-      "name": "Lunar White Tiger",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3332,56 +3278,8 @@
       "demand_stars": 1
     },
     {
-      "id": "toxic-kaijunior",
-      "name": "Toxic Kaijunior",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "birthday-butterfly-2023",
-      "name": "Birthday Butterfly 2023",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
       "id": "lionfish",
       "name": "Lionfish",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "floral-eggy",
-      "name": "Floral Eggy",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "frogspawn",
-      "name": "Frogspawn",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "stegosaurus",
-      "name": "Stegosaurus",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "bee",
-      "name": "Bee",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "ice-cube",
-      "name": "Ice Cube",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "dugong",
-      "name": "Dugong",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3392,8 +3290,14 @@
       "demand_stars": 1
     },
     {
-      "id": "easter-bunny",
-      "name": "Easter Bunny",
+      "id": "alicorn",
+      "name": "Alicorn",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "ibis",
+      "name": "Ibis",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3404,20 +3308,20 @@
       "demand_stars": 1
     },
     {
-      "id": "poison-dart-frog",
-      "name": "Poison Dart Frog",
+      "id": "slug",
+      "name": "Slug",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "lunar-ox",
-      "name": "Lunar Ox",
+      "id": "bee",
+      "name": "Bee",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "monkey",
-      "name": "Monkey",
+      "id": "toxic-kaijunior",
+      "name": "Toxic Kaijunior",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3428,62 +3332,8 @@
       "demand_stars": 1
     },
     {
-      "id": "cattuccino",
-      "name": "Cattuccino",
-      "demand": "2/3",
-      "demand_stars": 2
-    },
-    {
-      "id": "stray-cat-dragon",
-      "name": "Stray Cat Dragon",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "possum",
-      "name": "Possum",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "alicorn",
-      "name": "Alicorn",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "marabou-stork",
-      "name": "Marabou Stork",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "dj-snooze",
-      "name": "DJ Snooze",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "three-blind-mice",
-      "name": "Three Blind Mice",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "fire-stallion",
-      "name": "Fire Stallion",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "golden-dragon",
-      "name": "Golden Dragon",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "black-dog",
-      "name": "Black Dog",
+      "id": "stegosaurus",
+      "name": "Stegosaurus",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3494,38 +3344,26 @@
       "demand_stars": 1
     },
     {
-      "id": "liger",
-      "name": "Liger",
+      "id": "frogspawn",
+      "name": "Frogspawn",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "chilling-spider",
-      "name": "Chilling Spider",
+      "id": "cattuccino",
+      "name": "Cattuccino",
+      "demand": "2/3",
+      "demand_stars": 2
+    },
+    {
+      "id": "ice-cube",
+      "name": "Ice Cube",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "sea-turtle",
-      "name": "Sea Turtle",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "dolphin",
-      "name": "Dolphin",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "skelebat",
-      "name": "Skelebat",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "woodpecker",
-      "name": "Woodpecker",
+      "id": "possum",
+      "name": "Possum",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3536,8 +3374,8 @@
       "demand_stars": 1
     },
     {
-      "id": "triceratops",
-      "name": "Triceratops",
+      "id": "reindeer-dragon",
+      "name": "Reindeer Dragon",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3554,8 +3392,8 @@
       "demand_stars": 1
     },
     {
-      "id": "kelp-raider",
-      "name": "Kelp Raider",
+      "id": "scarecrow-horse",
+      "name": "Scarecrow Horse",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3566,8 +3404,164 @@
       "demand_stars": 1
     },
     {
-      "id": "dark-choccybunny",
-      "name": "Dark Choccybunny",
+      "id": "dj-snooze",
+      "name": "DJ Snooze",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "poison-dart-frog",
+      "name": "Poison Dart Frog",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "thorny-devil",
+      "name": "Thorny Devil",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "skelebat",
+      "name": "Skelebat",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "liger",
+      "name": "Liger",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "floral-eggy",
+      "name": "Floral Eggy",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "lunar-white-tiger",
+      "name": "Lunar White Tiger",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "chilling-spider",
+      "name": "Chilling Spider",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "easter-bunny",
+      "name": "Easter Bunny",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "starmite",
+      "name": "Starmite",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "black-dog",
+      "name": "Black Dog",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "birthday-butterfly-2023",
+      "name": "Birthday Butterfly 2023",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "dugong",
+      "name": "Dugong",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "dirty-ducky",
+      "name": "Dirty Ducky",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "kelp-raider",
+      "name": "Kelp Raider",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "monkey",
+      "name": "Monkey",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "triceratops",
+      "name": "Triceratops",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "electric-hornet",
+      "name": "Electric Hornet",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "golden-dragon",
+      "name": "Golden Dragon",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "fire-stallion",
+      "name": "Fire Stallion",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "woodpecker",
+      "name": "Woodpecker",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "sea-turtle",
+      "name": "Sea Turtle",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "marabou-stork",
+      "name": "Marabou Stork",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "three-blind-mice",
+      "name": "Three Blind Mice",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "lunar-ox",
+      "name": "Lunar Ox",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "stray-cat-dragon",
+      "name": "Stray Cat Dragon",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "dolphin",
+      "name": "Dolphin",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3578,44 +3572,14 @@
       "demand_stars": 1
     },
     {
+      "id": "dark-choccybunny",
+      "name": "Dark Choccybunny",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
       "id": "huntsman-robin",
       "name": "Huntsman Robin",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "dragonfly",
-      "name": "Dragonfly",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "walrus",
-      "name": "Walrus",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "golden-griffin",
-      "name": "Golden Griffin",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "purrowl",
-      "name": "Purrowl",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "dire-wolf",
-      "name": "Dire Wolf",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "blue-whale",
-      "name": "Blue Whale",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3626,8 +3590,8 @@
       "demand_stars": 1
     },
     {
-      "id": "cockroach",
-      "name": "Cockroach",
+      "id": "dire-wolf",
+      "name": "Dire Wolf",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3638,8 +3602,14 @@
       "demand_stars": 1
     },
     {
-      "id": "snowshoe-hare",
-      "name": "Snowshoe Hare",
+      "id": "diamond-mahi-mahi",
+      "name": "Diamond Mahi Mahi",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "purrowl",
+      "name": "Purrowl",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3650,86 +3620,38 @@
       "demand_stars": 1
     },
     {
+      "id": "cockroach",
+      "name": "Cockroach",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "blue-whale",
+      "name": "Blue Whale",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "golden-griffin",
+      "name": "Golden Griffin",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
       "id": "arctic-hare",
       "name": "Arctic Hare",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "diamond-mahi-mahi",
-      "name": "Diamond Mahi Mahi",
+      "id": "walrus",
+      "name": "Walrus",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "dracula-fish",
-      "name": "Dracula Fish",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "sea-skeleton-panda",
-      "name": "Sea Skeleton Panda",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "gila-monster",
-      "name": "Gila Monster",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "ezo-flying-squirrel",
-      "name": "Ezo Flying Squirrel",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "mrs-whiskerpips",
-      "name": "Mrs. Whiskerpips",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "moonpine",
-      "name": "Moonpine",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "red-cardinal",
-      "name": "Red Cardinal",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "persian-cat",
-      "name": "Persian Cat",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "kirin",
-      "name": "Kirin",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "halloween-blue-scorpion",
-      "name": "Halloween Blue Scorpion",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "winter-fawn",
-      "name": "Winter Fawn",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "tarantula",
-      "name": "Tarantula",
+      "id": "dragonfly",
+      "name": "Dragonfly",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3740,20 +3662,8 @@
       "demand_stars": 1
     },
     {
-      "id": "classic-teapot",
-      "name": "Classic Teapot",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "banded-palm-civet",
-      "name": "Banded Palm Civet",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "snowy-walrus",
-      "name": "Snowy Walrus",
+      "id": "dracula-fish",
+      "name": "Dracula Fish",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3764,38 +3674,8 @@
       "demand_stars": 1
     },
     {
-      "id": "orange-betta-fish",
-      "name": "Orange Betta Fish",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "bat",
-      "name": "Bat",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "hammerhead-shark",
-      "name": "Hammerhead Shark",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "ghost",
-      "name": "Ghost",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "rodeo-bull",
-      "name": "Rodeo Bull",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "gorilla",
-      "name": "Gorilla",
+      "id": "tarantula",
+      "name": "Tarantula",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3806,68 +3686,38 @@
       "demand_stars": 1
     },
     {
-      "id": "birthday-butterfly-2024",
-      "name": "Birthday Butterfly 2024",
+      "id": "classic-teapot",
+      "name": "Classic Teapot",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "rat",
-      "name": "Rat",
+      "id": "sea-skeleton-panda",
+      "name": "Sea Skeleton Panda",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "dotted-eggy",
-      "name": "Dotted Eggy",
+      "id": "winter-fawn",
+      "name": "Winter Fawn",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "emperor-shrimp",
-      "name": "Emperor Shrimp",
+      "id": "bat",
+      "name": "Bat",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "urchin",
-      "name": "Urchin",
+      "id": "gorilla",
+      "name": "Gorilla",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "zeopod",
-      "name": "Zeopod",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "crab",
-      "name": "Crab",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "rattlesnake",
-      "name": "Rattlesnake",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "yellow-lipped-sea-krait",
-      "name": "Yellow-Lipped Sea Krait",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "eel",
-      "name": "Eel",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "scarecrow",
-      "name": "Scarecrow",
+      "id": "ghost",
+      "name": "Ghost",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3878,14 +3728,158 @@
       "demand_stars": 1
     },
     {
+      "id": "snowy-walrus",
+      "name": "Snowy Walrus",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "urchin",
+      "name": "Urchin",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
       "id": "rhino-beetle",
       "name": "Rhino Beetle",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "tawny-frogmouth",
-      "name": "Tawny Frogmouth",
+      "id": "dotted-eggy",
+      "name": "Dotted Eggy",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "rodeo-bull",
+      "name": "Rodeo Bull",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "eel",
+      "name": "Eel",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "rat",
+      "name": "Rat",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "snowshoe-hare",
+      "name": "Snowshoe Hare",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "gila-monster",
+      "name": "Gila Monster",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "hammerhead-shark",
+      "name": "Hammerhead Shark",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "yellow-lipped-sea-krait",
+      "name": "Yellow-Lipped Sea Krait",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "ezo-flying-squirrel",
+      "name": "Ezo Flying Squirrel",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "persian-cat",
+      "name": "Persian Cat",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "orange-betta-fish",
+      "name": "Orange Betta Fish",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "rattlesnake",
+      "name": "Rattlesnake",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "red-cardinal",
+      "name": "Red Cardinal",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "halloween-blue-scorpion",
+      "name": "Halloween Blue Scorpion",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "banded-palm-civet",
+      "name": "Banded Palm Civet",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "zeopod",
+      "name": "Zeopod",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "moonpine",
+      "name": "Moonpine",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "emperor-shrimp",
+      "name": "Emperor Shrimp",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "crab",
+      "name": "Crab",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "mrs-whiskerpips",
+      "name": "Mrs. Whiskerpips",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "scarecrow",
+      "name": "Scarecrow",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "kirin",
+      "name": "Kirin",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "birthday-butterfly-2024",
+      "name": "Birthday Butterfly 2024",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3896,8 +3890,14 @@
       "demand_stars": 1
     },
     {
-      "id": "tasmanian-tiger",
-      "name": "Tasmanian Tiger",
+      "id": "velociraptor",
+      "name": "Velociraptor",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "angelfish",
+      "name": "Angelfish",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3908,8 +3908,32 @@
       "demand_stars": 1
     },
     {
-      "id": "angelfish",
-      "name": "Angelfish",
+      "id": "dingo",
+      "name": "Dingo",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "brachiosaurus",
+      "name": "Brachiosaurus",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "tawny-frogmouth",
+      "name": "Tawny Frogmouth",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "ground-sloth",
+      "name": "Ground Sloth",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "tasmanian-tiger",
+      "name": "Tasmanian Tiger",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -3926,122 +3950,8 @@
       "demand_stars": 1
     },
     {
-      "id": "velociraptor",
-      "name": "Velociraptor",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "dingo",
-      "name": "Dingo",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "ground-sloth",
-      "name": "Ground Sloth",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "brachiosaurus",
-      "name": "Brachiosaurus",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "bobageist",
-      "name": "Bobageist",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "hopbop",
-      "name": "Hopbop",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "icy-porcupine",
-      "name": "Icy Porcupine",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "maleo-bird",
-      "name": "Maleo Bird",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "piranha",
-      "name": "Piranha",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "ehecatl",
-      "name": "Ehecatl",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "starfish",
-      "name": "Starfish",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "borhyaena-gigantica",
-      "name": "Borhyaena Gigantica",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "sado-mole",
-      "name": "Sado Mole",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
       "id": "show-pony",
       "name": "Show Pony",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "black-marlin",
-      "name": "Black Marlin",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "lunar-tiger",
-      "name": "Lunar Tiger",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "pomeranian",
-      "name": "Pomeranian",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "ratatoskr",
-      "name": "Ratatoskr",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "gibbon",
-      "name": "Gibbon",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "garden-snake",
-      "name": "Garden Snake",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4052,38 +3962,44 @@
       "demand_stars": 1
     },
     {
-      "id": "stingray",
-      "name": "Stingray",
+      "id": "pandaguin-glooptodog",
+      "name": "Pandaguin Glooptodog",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "snorgle",
-      "name": "Snorgle",
+      "id": "jumpscare",
+      "name": "Jumpscare",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "mosquito",
-      "name": "Mosquito",
+      "id": "gibbon",
+      "name": "Gibbon",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "gumball-caterpillar",
-      "name": "Gumball Caterpillar",
+      "id": "halloween-black-mummy-cat",
+      "name": "Halloween Black Mummy Cat",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "bandicoot",
-      "name": "Bandicoot",
+      "id": "starfish",
+      "name": "Starfish",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "wren",
-      "name": "Wren",
+      "id": "toucan",
+      "name": "Toucan",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "ratatoskr",
+      "name": "Ratatoskr",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4100,6 +4016,42 @@
       "demand_stars": 1
     },
     {
+      "id": "mole",
+      "name": "Mole",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "beluga-whale",
+      "name": "Beluga Whale",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "ginger-cat",
+      "name": "Ginger Cat",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "stingray",
+      "name": "Stingray",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "gumball-caterpillar",
+      "name": "Gumball Caterpillar",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "angler-fish",
+      "name": "Angler Fish",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
       "id": "frozen-penguin",
       "name": "Frozen Penguin",
       "demand": "1/3",
@@ -4112,98 +4064,8 @@
       "demand_stars": 1
     },
     {
-      "id": "orca",
-      "name": "Orca",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "toucan",
-      "name": "Toucan",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "amber-butterfly",
-      "name": "Amber Butterfly",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "halloween-black-mummy-cat",
-      "name": "Halloween Black Mummy Cat",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "jumping-spider",
-      "name": "Jumping Spider",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "frankenfeline",
-      "name": "Frankenfeline",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "snowy-mammoth",
-      "name": "Snowy Mammoth",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "turtle-doves",
-      "name": "Turtle Doves",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "mole",
-      "name": "Mole",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "pandaguin-glooptodog",
-      "name": "Pandaguin Glooptodog",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "stitches",
-      "name": "Stitches",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "ginger-cat",
-      "name": "Ginger Cat",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "beluga-whale",
-      "name": "Beluga Whale",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "boohoo",
-      "name": "Boohoo",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "angus-calf",
-      "name": "Angus Calf",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "armadillo",
-      "name": "Armadillo",
+      "id": "bali-starling",
+      "name": "Bali Starling",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4214,14 +4076,104 @@
       "demand_stars": 1
     },
     {
-      "id": "ox",
-      "name": "Ox",
+      "id": "icy-porcupine",
+      "name": "Icy Porcupine",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "samoyed",
-      "name": "Samoyed",
+      "id": "mosquito",
+      "name": "Mosquito",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "black-marlin",
+      "name": "Black Marlin",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "ehecatl",
+      "name": "Ehecatl",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "orca",
+      "name": "Orca",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "pomeranian",
+      "name": "Pomeranian",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "maleo-bird",
+      "name": "Maleo Bird",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "turtle-doves",
+      "name": "Turtle Doves",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "borhyaena-gigantica",
+      "name": "Borhyaena Gigantica",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "angus-calf",
+      "name": "Angus Calf",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "garden-snake",
+      "name": "Garden Snake",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "hopbop",
+      "name": "Hopbop",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "snorgle",
+      "name": "Snorgle",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "frankenfeline",
+      "name": "Frankenfeline",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "amber-butterfly",
+      "name": "Amber Butterfly",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "bandicoot",
+      "name": "Bandicoot",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "bobageist",
+      "name": "Bobageist",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4232,32 +4184,44 @@
       "demand_stars": 1
     },
     {
-      "id": "2025-birthday-butterfly",
-      "name": "2025 Birthday Butterfly",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "angler-fish",
-      "name": "Angler Fish",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
       "id": "onza",
       "name": "Onza",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "jumpscare",
-      "name": "Jumpscare",
+      "id": "2025-birthday-butterfly",
+      "name": "2025 Birthday Butterfly",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "capuchin-monkey",
-      "name": "Capuchin Monkey",
+      "id": "snowy-mammoth",
+      "name": "Snowy Mammoth",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "wren",
+      "name": "Wren",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "ox",
+      "name": "Ox",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "jumping-spider",
+      "name": "Jumping Spider",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "lunar-tiger",
+      "name": "Lunar Tiger",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4268,20 +4232,56 @@
       "demand_stars": 1
     },
     {
-      "id": "bali-starling",
-      "name": "Bali Starling",
+      "id": "samoyed",
+      "name": "Samoyed",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "pom-pom-lemming",
-      "name": "Pom Pom Lemming",
+      "id": "capuchin-monkey",
+      "name": "Capuchin Monkey",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "teddy-bear-friend",
-      "name": "Teddy Bear Friend",
+      "id": "boohoo",
+      "name": "Boohoo",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "armadillo",
+      "name": "Armadillo",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "piranha",
+      "name": "Piranha",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "sado-mole",
+      "name": "Sado Mole",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "stitches",
+      "name": "Stitches",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "little-lamb",
+      "name": "Little Lamb",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "blue-cat",
+      "name": "Blue Cat",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4292,8 +4292,62 @@
       "demand_stars": 1
     },
     {
+      "id": "pink-dog",
+      "name": "Pink Dog",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
       "id": "chanekeh",
       "name": "Chanekeh",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "thunderfisher",
+      "name": "Thunderfisher",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "badger",
+      "name": "Badger",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "patchy-bear",
+      "name": "Patchy Bear",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "snowy-bear",
+      "name": "Snowy Bear",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "bolt",
+      "name": "Bolt",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "crimson-cape",
+      "name": "Crimson Cape",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "caramelgeist",
+      "name": "Caramelgeist",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "gingerbread-friend",
+      "name": "Gingerbread Friend",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4310,44 +4364,8 @@
       "demand_stars": 1
     },
     {
-      "id": "crimson-cape",
-      "name": "Crimson Cape",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "gingerbread-friend",
-      "name": "Gingerbread Friend",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "little-lamb",
-      "name": "Little Lamb",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "snowy-bear",
-      "name": "Snowy Bear",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "thunderfisher",
-      "name": "Thunderfisher",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "pink-dog",
-      "name": "Pink Dog",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "blue-cat",
-      "name": "Blue Cat",
+      "id": "teddy-bear-friend",
+      "name": "Teddy Bear Friend",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4358,44 +4376,14 @@
       "demand_stars": 1
     },
     {
-      "id": "badger",
-      "name": "Badger",
+      "id": "pom-pom-lemming",
+      "name": "Pom Pom Lemming",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "caramelgeist",
-      "name": "Caramelgeist",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "bolt",
-      "name": "Bolt",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "swordfish",
-      "name": "Swordfish",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "water-opossum",
-      "name": "Water Opossum",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "patchy-bear",
-      "name": "Patchy Bear",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "black-footed-ferret",
-      "name": "Black-Footed Ferret",
+      "id": "corgi",
+      "name": "Corgi",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4412,8 +4400,20 @@
       "demand_stars": 1
     },
     {
+      "id": "black-footed-ferret",
+      "name": "Black-Footed Ferret",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
       "id": "pangolin",
       "name": "Pangolin",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "swordfish",
+      "name": "Swordfish",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4424,8 +4424,8 @@
       "demand_stars": 1
     },
     {
-      "id": "blue-butterfly",
-      "name": "Blue Butterfly",
+      "id": "flying-fish",
+      "name": "Flying Fish",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4436,38 +4436,14 @@
       "demand_stars": 1
     },
     {
-      "id": "flying-fish",
-      "name": "Flying Fish",
+      "id": "water-opossum",
+      "name": "Water Opossum",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "corgi",
-      "name": "Corgi",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "unicorn-ducky",
-      "name": "Unicorn Ducky",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "japanese-snow-fairy",
-      "name": "Japanese Snow Fairy",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "clumpty",
-      "name": "Clumpty",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "angus-cow",
-      "name": "Angus Cow",
+      "id": "blue-butterfly",
+      "name": "Blue Butterfly",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4478,32 +4454,26 @@
       "demand_stars": 1
     },
     {
+      "id": "muskrat",
+      "name": "Muskrat",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "angus-cow",
+      "name": "Angus Cow",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "japanese-snow-fairy",
+      "name": "Japanese Snow Fairy",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
       "id": "shih-tzu",
       "name": "Shih Tzu",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "magpie",
-      "name": "Magpie",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "cherub-chipmunk",
-      "name": "Cherub Chipmunk",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "aye-aye",
-      "name": "Aye Aye",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "fire-foal",
-      "name": "Fire Foal",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4520,8 +4490,44 @@
       "demand_stars": 1
     },
     {
-      "id": "tegu",
-      "name": "Tegu",
+      "id": "magpie",
+      "name": "Magpie",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "cherub-chipmunk",
+      "name": "Cherub Chipmunk",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "fire-foal",
+      "name": "Fire Foal",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "california-condor",
+      "name": "California Condor",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "galapagos-sea-lion",
+      "name": "Galapagos Sea Lion",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "glyptodon-ducky",
+      "name": "Glyptodon Ducky",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "aye-aye",
+      "name": "Aye Aye",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4532,8 +4538,26 @@
       "demand_stars": 1
     },
     {
+      "id": "tegu",
+      "name": "Tegu",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "chocolate-labrador",
+      "name": "Chocolate Labrador",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
       "id": "abyssinian-cat",
       "name": "Abyssinian Cat",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "donkey",
+      "name": "Donkey",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4556,14 +4580,20 @@
       "demand_stars": 1
     },
     {
-      "id": "gold-mahi-mahi",
-      "name": "Gold Mahi Mahi",
+      "id": "grinmoire",
+      "name": "Grinmoire",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "grinmoire",
-      "name": "Grinmoire",
+      "id": "orangutan",
+      "name": "Orangutan",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "gold-mahi-mahi",
+      "name": "Gold Mahi Mahi",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4586,32 +4616,14 @@
       "demand_stars": 1
     },
     {
-      "id": "donkey",
-      "name": "Donkey",
+      "id": "clubtail-dragonfly",
+      "name": "Clubtail Dragonfly",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "orangutan",
-      "name": "Orangutan",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "muskrat",
-      "name": "Muskrat",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "chocolate-labrador",
-      "name": "Chocolate Labrador",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "milk-choccybunny",
-      "name": "Milk Choccybunny",
+      "id": "gummy-guana",
+      "name": "Gummy Guana",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4628,8 +4640,8 @@
       "demand_stars": 1
     },
     {
-      "id": "princess-mare",
-      "name": "Princess Mare",
+      "id": "jiggly-jerboa",
+      "name": "Jiggly Jerboa",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4646,14 +4658,14 @@
       "demand_stars": 1
     },
     {
-      "id": "gummy-guana",
-      "name": "Gummy Guana",
+      "id": "milk-choccybunny",
+      "name": "Milk Choccybunny",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "jiggly-jerboa",
-      "name": "Jiggly Jerboa",
+      "id": "white-choccybunny",
+      "name": "White Choccybunny",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4664,20 +4676,14 @@
       "demand_stars": 1
     },
     {
-      "id": "clubtail-dragonfly",
-      "name": "Clubtail Dragonfly",
+      "id": "princess-mare",
+      "name": "Princess Mare",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "cocoadile",
-      "name": "Cocoadile",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "white-choccybunny",
-      "name": "White Choccybunny",
+      "id": "rubber-ducky",
+      "name": "Rubber Ducky",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4718,62 +4724,14 @@
       "demand_stars": 1
     },
     {
-      "id": "rubber-ducky",
-      "name": "Rubber Ducky",
+      "id": "unicorn-ducky",
+      "name": "Unicorn Ducky",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "glyptodon-ducky",
-      "name": "Glyptodon Ducky",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "violet-friend",
-      "name": "Violet Friend",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "budgie-witch",
-      "name": "Budgie Witch",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "pinkypillar",
-      "name": "Pinkypillar",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "ms-muffet",
-      "name": "Ms. Muffet",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "california-condor",
-      "name": "California Condor",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "galapagos-sea-lion",
-      "name": "Galapagos Sea Lion",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "kakapo",
-      "name": "Kakapo",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "black-rhino",
-      "name": "Black Rhino",
+      "id": "black-tiger",
+      "name": "Black Tiger",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4784,8 +4742,32 @@
       "demand_stars": 1
     },
     {
+      "id": "black-rhino",
+      "name": "Black Rhino",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "kakapo",
+      "name": "Kakapo",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "ms-muffet",
+      "name": "Ms. Muffet",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
       "id": "2026-birthday-butterfly",
       "name": "2026 Birthday Butterfly",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "violet-friend",
+      "name": "Violet Friend",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4802,14 +4784,20 @@
       "demand_stars": 1
     },
     {
-      "id": "ruddy-duck",
-      "name": "Ruddy Duck",
+      "id": "cocoadile",
+      "name": "Cocoadile",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "storm-condor",
-      "name": "Storm Condor",
+      "id": "pinkypillar",
+      "name": "Pinkypillar",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "ruddy-duck",
+      "name": "Ruddy Duck",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4820,56 +4808,20 @@
       "demand_stars": 1
     },
     {
-      "id": "black-tiger",
-      "name": "Black Tiger",
+      "id": "budgie-witch",
+      "name": "Budgie Witch",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "cat",
-      "name": "Cat",
+      "id": "clumpty",
+      "name": "Clumpty",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "fennec-fox",
-      "name": "Fennec Fox",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "otter",
-      "name": "Otter",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "buffalo",
-      "name": "Buffalo",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "rabbit",
-      "name": "Rabbit",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "puma",
-      "name": "Puma",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "snow-puma",
-      "name": "Snow Puma",
-      "demand": "1/3",
-      "demand_stars": 1
-    },
-    {
-      "id": "poodle",
-      "name": "Poodle",
+      "id": "storm-condor",
+      "name": "Storm Condor",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4880,14 +4832,14 @@
       "demand_stars": 1
     },
     {
-      "id": "camel",
-      "name": "Camel",
+      "id": "puma",
+      "name": "Puma",
       "demand": "1/3",
       "demand_stars": 1
     },
     {
-      "id": "mouse",
-      "name": "Mouse",
+      "id": "rabbit",
+      "name": "Rabbit",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4898,8 +4850,8 @@
       "demand_stars": 1
     },
     {
-      "id": "parakeet",
-      "name": "Parakeet",
+      "id": "poodle",
+      "name": "Poodle",
       "demand": "1/3",
       "demand_stars": 1
     },
@@ -4910,8 +4862,56 @@
       "demand_stars": 1
     },
     {
+      "id": "camel",
+      "name": "Camel",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "parakeet",
+      "name": "Parakeet",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
       "id": "ant",
       "name": "Ant",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "snow-puma",
+      "name": "Snow Puma",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "mouse",
+      "name": "Mouse",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "buffalo",
+      "name": "Buffalo",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "fennec-fox",
+      "name": "Fennec Fox",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "cat",
+      "name": "Cat",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "otter",
+      "name": "Otter",
       "demand": "1/3",
       "demand_stars": 1
     }
