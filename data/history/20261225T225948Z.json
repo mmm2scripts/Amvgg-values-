@@ -1,0 +1,31 @@
+{
+  "type": "delta",
+  "timestamp": "2026-12-25T22:59:48Z",
+  "content_hash": "sha256:91257c77559bcdf6c0a51ee78dd843813e02c6e8d9ffee179e4b7749cde74783",
+  "previous_hash": "sha256:ae1e9ffdaa738d2e1848012b75cce208a63da0e0c402889489c02044fd586e0f",
+  "total_pets": 823,
+  "summary": {
+    "added": 2,
+    "removed": 0,
+    "pets_changed": 0,
+    "demand_increases": 0,
+    "demand_decreases": 0,
+    "other_changes": 0
+  },
+  "added": [
+    {
+      "id": "tiny-whiskerpips",
+      "name": "Tiny Whiskerpips",
+      "demand": "1/3",
+      "demand_stars": 1
+    },
+    {
+      "id": "santasquatch",
+      "name": "Santasquatch",
+      "demand": "1/3",
+      "demand_stars": 1
+    }
+  ],
+  "removed": [],
+  "changed": []
+}
